@@ -1,0 +1,399 @@
+
+:root {
+    --background: #f7f8f5;
+    --surface: #ffffff;
+    --primary: #657c63;
+    --primary-light: #eaf0e7;
+    --text: #252c25;
+    --muted: #858c83;
+    --border: #e9ece6;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--background);
+    color: var(--text);
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 24px;
+}
+
+/* Header */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+header h1 {
+    font-size: 27px;
+    font-weight: 700;
+}
+
+header h1 span {
+    color: var(--primary);
+}
+
+header p {
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.date-display {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* Welcome section */
+
+.welcome {
+    background: #e9efe5;
+    border-radius: 16px;
+    padding: 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.eyebrow {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: var(--primary);
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.welcome h2 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.welcome p:last-child {
+    color: #747e70;
+    font-size: 14px;
+}
+
+.welcome-icon {
+    font-size: 55px;
+    color: var(--primary);
+}
+
+/* Statistics */
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-bottom: 22px;
+}
+
+.stat-card {
+    background: var(--surface);
+    padding: 22px;
+    border: 1px solid var(--border);
+    border-radius: 13px;
+}
+
+.stat-card span {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.stat-card h2 {
+    font-size: 27px;
+    margin-top: 10px;
+}
+
+/* Dashboard */
+
+.dashboard {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.panel {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 24px;
+}
+
+.progress-panel {
+    grid-column: 1 / -1;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+    gap: 10px;
+}
+
+.section-heading h3 {
+    font-size: 17px;
+}
+
+.section-heading p {
+    font-size: 12px;
+    color: var(--muted);
+    margin-top: 5px;
+}
+
+.add-btn {
+    background: var(--primary-light);
+    color: var(--primary);
+    border: none;
+    padding: 10px 13px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+/* Habits */
+
+.habit-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.habit-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.habit-icon {
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    background: var(--primary-light);
+    display: grid;
+    place-items: center;
+}
+
+.habit-info h4 {
+    font-size: 13px;
+}
+
+.habit-info p {
+    font-size: 11px;
+    color: var(--muted);
+    margin-top: 4px;
+}
+
+.habit-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.streak {
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.complete-btn {
+    border: 1px solid var(--border);
+    background: white;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    cursor: pointer;
+    color: white;
+}
+
+.complete-btn.done {
+    background: var(--primary);
+    border-color: var(--primary);
+}
+
+/* Tasks */
+
+#taskForm {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 18px;
+}
+
+#taskForm input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    outline: none;
+    font-family: inherit;
+}
+
+#taskForm button {
+    width: 42px;
+    border: none;
+    background: var(--primary);
+    color: white;
+    border-radius: 8px;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.task-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.task-item input {
+    accent-color: var(--primary);
+    width: 16px;
+    height: 16px;
+}
+
+.task-item span {
+    flex: 1;
+    font-size: 13px;
+}
+
+.task-item.completed span {
+    text-decoration: line-through;
+    color: var(--muted);
+}
+
+.delete-btn {
+    border: none;
+    background: none;
+    color: #b0b5ae;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* Chart */
+
+.chart {
+    height: 180px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-around;
+    gap: 15px;
+    border-bottom: 1px solid var(--border);
+    padding: 10px 0;
+}
+
+.chart-day {
+    flex: 1;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 8px;
+}
+
+.bar-container {
+    height: 130px;
+    width: 100%;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.bar {
+    width: 65%;
+    max-width: 38px;
+    background: #dce7d7;
+    border-radius: 6px 6px 0 0;
+    min-height: 3px;
+    transition: height 0.3s;
+}
+
+.bar.today {
+    background: var(--primary);
+}
+
+.chart-day span {
+    font-size: 11px;
+    color: var(--muted);
+}
+
+.chart-day small {
+    font-size: 10px;
+    color: var(--muted);
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 35px 0 10px;
+    font-size: 10px;
+    letter-spacing: 1px;
+    color: var(--muted);
+}
+
+/* Responsive */
+
+@media (max-width: 700px) {
+    .container {
+        padding: 25px 16px;
+    }
+
+    .dashboard {
+        grid-template-columns: 1fr;
+    }
+
+    .progress-panel {
+        grid-column: auto;
+    }
+
+    .stats {
+        gap: 8px;
+    }
+
+    .stat-card {
+        padding: 13px;
+    }
+
+    .stat-card h2 {
+        font-size: 20px;
+    }
+
+    .stat-card span {
+        font-size: 10px;
+    }
+
+    .welcome {
+        padding: 25px;
+    }
+
+    .welcome h2 {
+        font-size: 24px;
+    }
+
+    header {
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .date-display {
+        text-align: right;
+        font-size: 11px;
+    }
+}

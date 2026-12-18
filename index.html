@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Reset | Personal Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <header>
+            <div>
+                <h1>Daily Reset<span>.</span></h1>
+                <p>Your day, your goals, your progress.</p>
+            </div>
+            <div class="date-display" id="currentDate"></div>
+        </header>
+
+        <!-- Welcome -->
+        <section class="welcome">
+            <div>
+                <p class="eyebrow">YOUR PERSONAL SPACE</p>
+                <h2>Make today count.</h2>
+                <p>Small steps every day lead to big changes.</p>
+            </div>
+            <div class="welcome-icon">✦</div>
+        </section>
+
+        <!-- Statistics -->
+        <section class="stats">
+            <div class="stat-card">
+                <span>Habits completed</span>
+                <h2 id="completedCount">0/0</h2>
+            </div>
+
+            <div class="stat-card">
+                <span>Current streak</span>
+                <h2 id="totalStreak">0 🔥</h2>
+            </div>
+
+            <div class="stat-card">
+                <span>Daily progress</span>
+                <h2 id="dailyProgress">0%</h2>
+            </div>
+        </section>
+
+        <main class="dashboard">
+
+            <!-- Habit Tracker -->
+            <section class="panel">
+                <div class="section-heading">
+                    <div>
+                        <h3>Daily habits</h3>
+                        <p>Build consistency, one habit at a time.</p>
+                    </div>
+                    <button class="add-btn" id="addHabitBtn">+ Add habit</button>
+                </div>
+
+                <div id="habitList"></div>
+            </section>
+
+            <!-- Daily Checklist -->
+            <section class="panel">
+                <div class="section-heading">
+                    <div>
+                        <h3>Today's checklist</h3>
+                        <p>Things I want to accomplish today.</p>
+                    </div>
+                </div>
+
+                <form id="taskForm">
+                    <input
+                        type="text"
+                        id="taskInput"
+                        placeholder="Add a task..."
+                        required
+                    >
+                    <button type="submit">+</button>
+                </form>
+
+                <div id="taskList"></div>
+            </section>
+
+            <!-- Weekly Progress -->
+            <section class="panel progress-panel">
+                <div class="section-heading">
+                    <div>
+                        <h3>Weekly progress</h3>
+                        <p>Your habit completion over the last 7 days.</p>
+                    </div>
+                </div>
+
+                <div id="weeklyChart" class="chart"></div>
+            </section>
+
+        </main>
+
+        <footer>
+            <p>DAILY RESET © 2026 — ONE DAY AT A TIME.</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
