@@ -1,0 +1,9 @@
+﻿{
+  "habits": [
+    { "id": "habit-read", "name": "Read 10 pages", "icon": "\uD83D\uDCD6", "dates": [] },
+    { "id": "habit-exercise", "name": "Exercise", "icon": "\uD83C\uDFC3", "dates": [] },
+    { "id": "habit-water", "name": "Drink 2L of water", "icon": "\uD83D\uDCA7", "dates": [] },
+    { "id": "habit-study", "name": "Study for 1 hour", "icon": "\u270D\uFE0F", "dates": [] }
+  ],
+  "tasks": []
+}
